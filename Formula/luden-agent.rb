@@ -1,24 +1,24 @@
 class LudenAgent < Formula
   desc "Desktop/server executor agent (headless or UI-bridge visual mode)"
   homepage "https://github.com/byacodelabs/luden-agent"
-  version "0.1.0"
+  version "0.1.1"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.0/luden-agent-darwin-arm64.tar.gz"
-      sha256 "39ec9877ac32816a0d8f5c9c872f2e15ab78d58249b663f316bc193e655fb446"
+      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.1/luden-agent-darwin-arm64.tar.gz"
+      sha256 "d76e8c95ca9e6e77dd22d860d438c960a289718c9ec0bb7130863f370fbb8c1b"
     end
     on_intel do
-      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.0/luden-agent-darwin-amd64.tar.gz"
-      sha256 "ff04291781718d15d8c016d9fd0ba2c6ab331315f99085aeac441b2ecc79c7b7"
+      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.1/luden-agent-darwin-amd64.tar.gz"
+      sha256 "4d00d773ec45a9d71817e12362467c7ed5b148639eeb4f476dc76e1a5a486ee6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.0/luden-agent-linux-amd64.tar.gz"
-      sha256 "b4da5e4d293bf633dcac4e01ec09c9e1b439bee52a9e94eaa6801039e6a4e6b7"
+      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.1/luden-agent-linux-amd64.tar.gz"
+      sha256 "1ece61a7eca278a35bfe6c2e716da3346e7a5f065edc0a2b1223c0a902cd6f45"
     end
   end
 
