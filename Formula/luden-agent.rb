@@ -1,24 +1,24 @@
 class LudenAgent < Formula
   desc "Desktop/server executor agent (headless or UI-bridge visual mode)"
   homepage "https://github.com/byacodelabs/luden-agent"
-  version "0.1.2"
+  version "0.2.0"
   license "Proprietary"
 
   on_macos do
     on_arm do
-      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.2/luden-agent-darwin-arm64.tar.gz"
-      sha256 "42067ba29d66c6ef87b6707731ff223a70c72f253467554abaa0002e45ee4867"
+      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.2.0/luden-agent-darwin-arm64.tar.gz"
+      sha256 "9c52b7a44d997f747d93910a98d20d77d167c9a65d4d3e18826e3f78c9bb3206"
     end
     on_intel do
-      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.2/luden-agent-darwin-amd64.tar.gz"
-      sha256 "a7fb4dd900fdaad4cc7d75984d9bf539a07e4bcab0c1c2a71525129964495ff9"
+      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.2.0/luden-agent-darwin-amd64.tar.gz"
+      sha256 "303521d7d2a512d68ef1c2bc06ae83272373096c67cdad5bd53a48387d88c8ef"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.1.2/luden-agent-linux-amd64.tar.gz"
-      sha256 "ed309d70daa8436dd549e95e5e78be20dc92a4596b927f8064a038fc1e9823e9"
+      url "https://github.com/byacodelabs/luden-agent/releases/download/v0.2.0/luden-agent-linux-amd64.tar.gz"
+      sha256 "6a4606118593e66731f40f1b9102ae329c5dfaa1cdb49aec44350f46109778ae"
     end
   end
 
@@ -27,8 +27,8 @@ class LudenAgent < Formula
   end
 
   test do
-    # internal version string is "alice-agent N1" — luden-agent is the public
-    # distribution name only, the binary's own identity string is unchanged.
-    assert_match "alice-agent", shell_output("#{bin}/luden-agent version")
+    # as of v0.2.0 the internal identity string matches the public name too
+    # (source repo renamed alice-agent -> luden-agent, see ADR-0050 addendum).
+    assert_match "luden-agent", shell_output("#{bin}/luden-agent version")
   end
 end
